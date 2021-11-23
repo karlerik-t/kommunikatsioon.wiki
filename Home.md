@@ -1,12 +1,16 @@
-# Veebileht interneti kaudsetest kommunikatsiooni võimalustest 
+### Veebileht interneti kaudsetest kommunikatsiooni võimalustest 
 
-Veebileht pakub informatsiooni järgnevatest platvormidest: Discord, Slack, Teams, Zoom. 
+Veebileht pakub informatsiooni järgnevatest platvormidest: 
+* Discord, 
+* Slack, 
+* Teams, 
+* Zoom. 
 
-# Mida see kujutab endast?
+### Mida see kujutab endast?
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-# Kuidas saan vaadata veebilehte?
+### Kuidas saan vaadata veebilehte?
 
 Veebileht sai koostatud projekti jaoks, mistõttu pole see aktiivselt kättesaadaval (i.e. keegi ei hosti). Seega peab esiteks selle allalaadima:
 `git clone https://github.com/karlerik-t/kommunikatsioon`
