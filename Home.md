@@ -13,6 +13,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 ### Kuidas saan vaadata veebilehte?
 
 Veebileht sai koostatud projekti jaoks, mistõttu pole see aktiivselt kättesaadaval (i.e. keegi ei hosti). Seega peab esiteks selle allalaadima:
+
 `git clone https://github.com/karlerik-t/kommunikatsioon`
 
 Edasi on võimalik avada index.html läbi veebibrauseri.
