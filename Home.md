@@ -1,14 +1,26 @@
-### Veebileht interneti kaudsetest kommunikatsiooni võimalustest 
+### Mis on veebilehe eesmärk?
 
-Veebileht pakub informatsiooni järgnevatest platvormidest: 
-* Discord, 
-* Slack, 
-* Teams, 
-* Zoom. 
+Veebilehe eesmärk on tutvustada populaarseid interneti kaudseid võimalusi kommunikatsiooniks (VoIP). Veebileht mainib olemasolevaid veebilehti/tarkvara ja edastab nendest lühikokkuvõtte. Saadaval on informatsioon Discordist, Slackist, Teamsist ja Zoomist.
 
-### Mida see kujutab endast?
+### Kes on tiimiliikmed?
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+* Martin Sild
+* Sander Sojone
+* Karl Erik Toomemägi
+
+### Milline on tiimisisene tööjaotus?
+
+| Töö                        | Nimi/tegijad
+| :---                       | :---
+| Sõnastus ja informatsioon  | Kõik liikmed
+| Pealeht                    | M. Sild
+| Vahelehed                  | Kõik liikmed
+| CSS                        | S. Sojone
+| JS                         | S. Sojone
+| Errorite testija           | M. Sild
+| GitHub                     | K. E. Toomemägi
+| Täiendav meedia            | K. E. Toomemägi
+| Koosolekud                 | Kõik liikmed
 
 ### Kuidas saan vaadata veebilehte?
 
