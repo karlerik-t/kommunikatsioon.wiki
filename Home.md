@@ -1,6 +1,6 @@
 ### Mis on veebilehe eesmärk?
 
-Veebilehe eesmärk on tutvustada populaarseid interneti kaudseid võimalusi kommunikatsiooniks (VoIP). Veebileht mainib olemasolevaid veebilehti/tarkvara ja edastab nendest lühikokkuvõtte. Saadaval on informatsioon Discordist, Teamsist ja Zoomist.
+Veebilehe eesmärk on tutvustada populaarseid interneti kaudseid võimalusi kommunikatsiooniks (VoIP). Veebileht mainib olemasolevaid veebilehti/tarkvara ja edastab nendest lühikokkuvõtte. Saadaval on informatsioon Discordist, Slackist, Teamsist ja Zoomist.
 
 ### Kes on tiimiliikmed?
 
