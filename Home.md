@@ -28,4 +28,4 @@ Veebileht sai koostatud projekti jaoks, mistõttu pole see aktiivselt kättesaad
 
 `git clone https://github.com/karlerik-t/kommunikatsioon`
 
-Edasi on võimalik avada index.html läbi veebibrauseri.
+Edasi on võimalik avada pealeht.html läbi veebibrauseri.
