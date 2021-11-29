@@ -22,9 +22,11 @@ Veebilehe eesmärk on tutvustada populaarseid interneti kaudseid võimalusi komm
 | Täiendav meedia            | K. E. Toomemägi
 | Koosolekud                 | Kõik liikmed
 
-### Kuidas saan vaadata veebilehte?
+### Kuidas saan näha veebilehte?
 
-Veebileht sai koostatud projekti jaoks, mistõttu pole see aktiivselt kättesaadaval (i.e. keegi ei hosti). Seega peab esiteks selle allalaadima:
+Veebileht on kättesaadaval järgmisel lingil: [kodu.ut.ee](https://kodu.ut.ee/~karlerto/)
+
+Kui eelnev lehekülg pole kättesaadaval (i.e. lehekülg eemaldatud või muud probleemid võrguga), siis peab repositooriumi allalaadima:
 
 `git clone https://github.com/karlerik-t/kommunikatsioon`
 
